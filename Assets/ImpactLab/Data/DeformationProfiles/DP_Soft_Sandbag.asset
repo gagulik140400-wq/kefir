@@ -1,0 +1,32 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 714765960a0fd974cba4790f3bdbaeb7, type: 3}
+  m_Name: DP_Soft_Sandbag
+  m_EditorClassIdentifier: ImpactLab.Runtime::ImpactLab.Deformation.DeformationProfile
+  hardnessJoules: 45
+  radiusMultiplier: 1.55
+  depthMultiplier: 0.82
+  maximumCumulativeDisplacementMeters: 0.18
+  falloffMode: 2
+  rimStrength: 0.05
+  noiseAmplitudeFraction: 0.14
+  noiseFrequencyCyclesPerMeter: 14
+  anisotropyAxisLocal: {x: 1, y: 0, z: 0}
+  anisotropyAmount: 0.25
+  normalDirectionBlend: 0.6
+  recoveryMode: 4
+  recoverySpeedMetersPerSecond: 0.012
+  recoveryFraction: 0.35
+  tangentQualityMode: 1
+  colliderPolicy: 0
+  colliderSyncIntervalSeconds: 0.15
+  effectProfile: {fileID: 11400000, guid: d7f7aa8368a028d429291781ff455a62, type: 2}

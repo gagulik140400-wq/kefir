@@ -1,0 +1,25 @@
+{
+  "name": "ImpactLab.Tests.PlayMode",
+  "rootNamespace": "ImpactLab.Tests.PlayMode",
+  "references": [
+    "ImpactLab.Runtime",
+    "UnityEngine.TestRunner",
+    "Unity.TextMeshPro",
+    "Unity.InputSystem",
+    "UnityEngine.UI",
+    "Unity.RenderPipelines.Universal.Runtime"
+  ],
+  "includePlatforms": [],
+  "excludePlatforms": [],
+  "allowUnsafeCode": false,
+  "overrideReferences": true,
+  "precompiledReferences": [
+    "nunit.framework.dll"
+  ],
+  "autoReferenced": false,
+  "defineConstraints": [
+    "UNITY_INCLUDE_TESTS"
+  ],
+  "versionDefines": [],
+  "noEngineReferences": false
+}

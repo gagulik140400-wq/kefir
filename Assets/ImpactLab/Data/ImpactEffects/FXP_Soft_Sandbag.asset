@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b6db67858d41bbb419d190c45eec04e8, type: 3}
+  m_Name: FXP_Soft_Sandbag
+  m_EditorClassIdentifier: ImpactLab.Runtime::ImpactLab.Impacts.MaterialImpactEffectProfile
+  stableEffectId: 805
+  debugColor: {r: 0.8, g: 0.4745098, b: 0.654902, a: 1}
+  materialKind: 5
+  impactVfxPrefab: {fileID: 4018632595910463626, guid: 4072aea59553e8b4188eaee856fd22a4, type: 3}
+  decalMaterial: {fileID: 0}
+  impactAudioClip: {fileID: 8300000, guid: 5c5b3ce643fe4f7458e5888667c959b7, type: 3}
+  poolCapacity: 8
+  effectLifetimeSeconds: 1.05
+  effectScale: 1.12
+  audioVolume: 0.72
+  audioPitchJitter: 0.055

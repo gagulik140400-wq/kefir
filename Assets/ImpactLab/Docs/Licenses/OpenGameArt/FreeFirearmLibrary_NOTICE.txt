@@ -1,0 +1,33 @@
+Asset: The Free Firearm Sound Library
+Authors/recordists: Ben Jaszczak, Brian Nelson, Kevin Heras, Matthew Nanney
+OpenGameArt submitter: bart
+Platform page: https://opengameart.org/content/the-free-firearm-sound-library
+Legacy node URL: https://opengameart.org/node/21826
+License: Creative Commons Zero 1.0 (CC0)
+License URL: https://creativecommons.org/publicdomain/zero/1.0/
+Acquired: 2026-07-26
+
+OpenGameArt hosts the prepared archive because the original project site is no
+longer available. No login, executable downloader, mirror, or MediaFire payload
+was used.
+
+Downloaded archive: Prepared SFX Library.7z
+Archive size: 193,954,738 bytes
+Archive SHA-256: cc1ab5a99a0a365105c7c5dd783f4b0b1fe90938114d3ceec53856bfe005f7d6
+
+Imported unmodified source files:
+- Source/Prepared Master Sheet.csv
+- Source/Audio/Walther PPQ/X_39P.wav
+- Source/Audio/Nova/O_21P.wav
+- Source/Audio/Tikka/W_29P.wav
+- Source/Audio/Mossberg/N_30P.wav
+
+Selected-source SHA-256:
+- X_39P.wav: d679a3cd87eae2898d984159f83544392932e6b77526045b672e3aaa9c2dda9f
+- O_21P.wav: 5661d0625e4634f19e6e316c13693b80c8e28cd9f716cf9c75c465153ae40815
+- W_29P.wav: b1ffe3c104391bf8ceb8337aa4d5a2ca47938fb88ccbd051cdd2b2e205d9e72b
+- N_30P.wav: b5a28243e16f8cb10adfc5225d96e90f108d24393fcfffcca6dcf203af03634a
+
+The recordings remain unmodified under ThirdParty. Short per-weapon excerpts
+are separate first-party derivatives under Art/FirstParty/Audio/Stage24; exact
+trim/processing and derivative hashes are documented in IMPACT_EFFECT_MAPPING.md.

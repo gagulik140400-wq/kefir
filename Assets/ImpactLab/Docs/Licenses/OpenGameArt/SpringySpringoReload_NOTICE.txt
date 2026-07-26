@@ -1,0 +1,17 @@
+Asset: Gun reload sounds
+Author: SpringySpringo
+Platform page: https://opengameart.org/content/gun-reload-sounds
+License: Creative Commons Zero 1.0 (CC0)
+License URL: https://creativecommons.org/publicdomain/zero/1.0/
+Acquired: 2026-07-26
+
+The author states that credit is optional. Impact Lab records the author and
+source for traceability.
+
+Imported unmodified files and SHA-256:
+- gunreload1.wav
+  685cac6a184e3cc3ec09a25b6ddb1d6feffd86d469778f339aa423d384035c50
+- assaultriflereload1.wav
+  efb2d724d634eabe6ba8d3065686abca848bb7497d4d43a5e4aed5e5ea23016f
+- shotguncock.wav
+  33e007321ba83301c861aef573f2c40b70bc62f8f24c0164877e6dd123e24371

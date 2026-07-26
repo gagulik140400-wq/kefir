@@ -1,0 +1,12 @@
+Asset: Mechanical Explosion
+Author: Spring Spring
+Platform page: https://opengameart.org/content/mechanical-explosion
+License: Creative Commons Zero 1.0 (CC0)
+License URL: https://creativecommons.org/publicdomain/zero/1.0/
+Acquired: 2026-07-26
+
+Imported unmodified file:
+- mechanical_explosion.wav
+
+Source file SHA-256:
+13e9f713bd0d5921b223b01d29d68bb7625a1a1fbf1894af35ebfd5ef72c8632

@@ -1,0 +1,74 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3ba2dedb1d3325946892dce1296ae932, type: 3}
+  m_Name: WD_Pistol
+  m_EditorClassIdentifier: ImpactLab.Runtime::ImpactLab.Weapons.WeaponDefinition
+  stableId: 1701
+  displayName: Pistol
+  fireMode: 0
+  roundsPerMinute: 300
+  magazineCapacity: 12
+  reserveRounds: 60
+  reloadDurationSeconds: 1.35
+  reloadMode: 0
+  equipDurationSeconds: 0.18
+  projectileArchetype: 0
+  projectilePrefab: {fileID: 3737690537734985646, guid: 1ec6665984b423c42b88da599ef6baaf, type: 3}
+  muzzleVelocityMetersPerSecond: 260
+  projectileMassKilograms: 0.009
+  gravityScale: 1
+  linearDragPerSecond: 0.002
+  maximumLifetimeSeconds: 3
+  maximumRangeMeters: 500
+  requestedImpactRadiusMeters: 0.095
+  pelletsPerShot: 1
+  spreadHalfAngleDegrees: 0.08
+  spreadSeedPolicy: 0
+  deformationEnergyMultiplier: 2.4
+  deformationRadiusMultiplier: 1
+  grenadeDetonationMode: 0
+  grenadeFuseSeconds: 2.25
+  grenadeMinimumContactSpeedMetersPerSecond: 2
+  grenadeMaximumBounceCount: 0
+  grenadeRestitution: 0.42
+  grenadeFriction: 0.2
+  grenadeSpinDegreesPerSecond: 720
+  explosionRadiusMeters: 4.25
+  explosionPeakEnergyJoules: 2400
+  explosionFalloffExponent: 1
+  explosionDeformationRadiusMeters: 0.24
+  explosionPropagationSpeedMetersPerSecond: 40
+  explosionMaximumRigidbodyImpulseNewtonSeconds: 120
+  viewmodelPrefab: {fileID: 6470755326668040374, guid: 0537d416c42dbaa40bffe4e4dad07ba2, type: 3}
+  recoilDistanceMeters: 0.021
+  recoilPitchDegrees: 3.2
+  recoilReturnMetersPerSecond: 0.78
+  swayDistanceMeters: 0.008
+  swayRotationDegrees: 1.6
+  swayResponsePerSecond: 13
+  aimFieldOfViewDegrees: 55
+  aimTransitionSeconds: 0.14
+  aimPresentationMode: 0
+  cameraRecoilPitchDegrees: 1.2
+  cameraRecoilRecoveryDegreesPerSecond: 12
+  usesProceduralBolt: 0
+  boltTravelMeters: 0
+  boltLiftDegrees: 0
+  usesProceduralPump: 0
+  pumpTravelMeters: 0
+  muzzleVfxPrefab: {fileID: 2846704438478262948, guid: f47d4de60bb28124e98c275fb2934ab9, type: 3}
+  shellEjectionPrefab: {fileID: 4248868684464887895, guid: edfcc867cfdc7bb43a016d12e9b2c333, type: 3}
+  shellLifetimeSeconds: 0.9
+  shellEjectionSpeedMetersPerSecond: 1.8
+  shellEjectionUpSpeedMetersPerSecond: 1.2
+  fireAudioClip: {fileID: 8300000, guid: d01e6fc684570dc42803b4a0215b9fd4, type: 3}
+  reloadAudioClip: {fileID: 8300000, guid: 3d91c7f3abec6644dbd932ac90599402, type: 3}
